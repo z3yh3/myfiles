@@ -23,5 +23,5 @@ sgpt --shell "Write your Linux question here"
 
 
 
-Api key : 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
+Api key : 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
 
