@@ -1,5 +1,6 @@
 gpt
 --------------------------------------------------------------------------------
+su -   or   sudo -i
 
 lsb_release -a
 
@@ -15,13 +16,27 @@ sgpt --help
 
 sgpt
 
+pipx list
+
+export PATH="$PATH:/root/.local/bin"
+
+which sgpt
+
+sgpt --help
+
+sgpt --shell "create file name ali"
+
+pipx ensurepath
+
 ------------------------------------------------------------------------------
 
 example for Q command : 
 
 sgpt --shell "Write your Linux question here"
 
+#Delete old Api: rm -f /root/.config/shell_gpt/.sgptrc
 
+#to input the key: sgpt "hello" 
 
 Api key : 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
 
