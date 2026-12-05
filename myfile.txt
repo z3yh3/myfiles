@@ -1,0 +1,27 @@
+gpt
+--------------------------------------------------------------------------------
+
+lsb_release -a
+
+sudo apt update && sudo apt install pipx python3-venv -y
+
+pipx install shell-gpt
+
+pipx ensurepath
+
+pipx inject shell-gpt click
+
+sgpt --help
+
+sgpt
+
+------------------------------------------------------------------------------
+
+example for Q command : 
+
+sgpt --shell "Write your Linux question here"
+
+
+
+Api key : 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
+
