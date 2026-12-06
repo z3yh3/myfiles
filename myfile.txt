@@ -14,7 +14,7 @@ pipx inject shell-gpt click
 
 sgpt --help
 
-sgpt
+sgpt "Hi"
 
 pipx list
 
